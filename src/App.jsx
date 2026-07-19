@@ -52,7 +52,7 @@ const wellnessLegend = [
   },
   {
     range: "0–39",
-    label: "Human Review Recommended",
+    label: "Human Review",
     className: "review",
   },
 ];
@@ -1581,7 +1581,7 @@ function App() {
                     </div>
 
                     <span>
-                      Resting Heart Rate
+                      RHR
                     </span>
 
                     <strong>
@@ -1603,7 +1603,7 @@ function App() {
                     </div>
 
                     <span>
-                      Heart Rate Variability
+                      HRV
                     </span>
 
                     <strong>
