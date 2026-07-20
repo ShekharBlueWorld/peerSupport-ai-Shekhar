@@ -1603,7 +1603,7 @@ function App() {
                     </div>
 
                     <span>
-                      HRV
+                      HRVA
                     </span>
 
                     <strong>
